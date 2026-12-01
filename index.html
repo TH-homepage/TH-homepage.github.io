@@ -2,10 +2,135 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>テストホームページ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>氏名 | 研究者ホームページ</title>
+  <style>
+    body {
+      font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      line-height: 1.7;
+      color: #333;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 2rem 1.2rem;
+      background-color: #fafafa;
+    }
+    header {
+      border-bottom: 2px solid #2c3e50;
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem 0;
+      font-size: 1.8rem;
+      color: #2c3e50;
+    }
+    .affiliation {
+      margin: 0;
+      color: #555;
+      font-size: 1rem;
+    }
+    h2 {
+      font-size: 1.35rem;
+      color: #2c3e50;
+      border-left: 4px solid #2c3e50;
+      padding-left: 0.75rem;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    ul.career-list {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul.career-list li {
+      margin-bottom: 0.6rem;
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .career-period {
+      font-weight: bold;
+      min-width: 160px;
+      color: #444;
+    }
+    ol.pub-list {
+      padding-left: 1.5rem;
+    }
+    ol.pub-list li {
+      margin-bottom: 0.9rem;
+    }
+    .pub-title {
+      font-weight: bold;
+    }
+    .pub-journal {
+      font-style: italic;
+    }
+    a {
+      color: #1a66b3;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #ddd;
+      font-size: 0.85rem;
+      color: #777;
+    }
+  </style>
 </head>
 <body>
-  <h1>ホームページを公開</h1>
-  <p>テストページです。</p>
+
+  <header>
+    <h1>氏名（ローマ字表記）</h1>
+    <p class="affiliation">所属機関・部局・職位</p>
+    <p><a href="https://researchmap.jp/hori_taka" target="_blank" rel="noopener">researchmap プロフィール</a></p>
+  </header>
+
+  <main>
+    <!-- 経歴セクション -->
+    <section id="career">
+      <h2>経歴</h2>
+      <ul class="career-list">
+        <li>
+          <span class="career-period">20XX年4月 - 現在</span>
+          <span>〇〇大学 〇〇学部 助教</span>
+        </li>
+        <li>
+          <span class="career-period">20XX年4月 - 20XX年3月</span>
+          <span>〇〇大学大学院 〇〇研究科 博士後期課程</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 査読付き論文セクション -->
+    <section id="peer-reviewed">
+      <h2>査読付き論文</h2>
+      <ol class="pub-list">
+        <li>
+          著者名1, <strong>自分の名前</strong>, 著者名2:
+          <span class="pub-title">論文タイトルがここに入ります</span>,
+          <span class="pub-journal">雑誌名</span>, Vol. 10, No. 2, pp. 100-115, 2025.
+          [<a href="https://doi.org/10.xxxx/xxxxx" target="_blank" rel="noopener">DOI</a>]
+        </li>
+      </ol>
+    </section>
+
+    <!-- 査読なし論文・その他業績セクション -->
+    <section id="non-peer-reviewed">
+      <h2>査読なし論文・その他</h2>
+      <ol class="pub-list">
+        <li>
+          <strong>自分の名前</strong>, 著者名
+          <span class="pub-journal">掲載誌・会議名</span>, pp. 10-15, 2024.
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 氏名</p>
+  </footer>
+
 </body>
 </html>
