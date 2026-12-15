@@ -95,7 +95,7 @@
       margin: 0;
     }
     summary.section-summary::after {
-      content: "🐈";
+      content: "▶︎";
       font-size: 0.9rem;
       color: #2c3e50;
       transition: transform 0.2s;
@@ -336,8 +336,9 @@
     
     <!-- 査読なし論文・その他業績セクション -->
     <section id="non-peer-reviewed">
-      <h2>査読なし論文・その他</h2>
-      <ol class="pub-list">
+    <details>
+      <summary class="section-summary"><h2>査読なし論文・その他</h2></summary>
+       <ol class="pub-list">
         <li>
           <span class="pub-title"><a href="https://scixplorer.org/abs/2013CBET.3414....1M/abstract">Supernova 2013Y</a></span><br>
           T. Morokuma, R. Okamoto, <strong>◯ T. Horiuchi</strong>, T. Misawa, N. Tominaga, M. Tanaka, K. Mori, E. Hsiao, C. Contreras, C. Gonzalez, ...<br>
@@ -483,6 +484,7 @@
           <span class="pub-journal">Proceedings of SPIE (Ground-based and Airborne Telescopes XI)</span>, 2026, 14147, 141470V
           
       </ol>
+      </details>
     </section>
   </main>
 
